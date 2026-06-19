@@ -1,21 +1,17 @@
-# A Quick Guide to Scientific Design and Style
+Science seems like an entirely rational process from the outside, but it is full of many decisions that seem to have no best answer in the moment. Questions like "what makes a good figure" or "when should I do X" are highly dependent on your project and your own scientific style. I've summarized my views on common questions like these here; you may disagree, but if nothing else, they may be useful as starting points!
 
 # How do I design a good experiment? When should I run an experiment?
 
-Michael C. Frank has a wonderful online book about this called [Experimentology](https://experimentology.io). It's very short and accessible, and I highly recommend reading the whole thing if you get the chance. It was written for psychologists, but the principles are general enough that they apply equally well to our lab. I first recommend learning the bare minimum about causal inference, like what a causal graph is, what the nodes and connections between them mean, and counterfactuals. Then, read the chapters under Foundations, Planning, and Execution. (Frankly (no pun intended), every chapter is great; just read the whole thing!)
+Michael C. Frank has a wonderful online book about this called [Experimentology](https://experimentology.io). It's very short and accessible, and I highly recommend reading the whole thing. It was written for psychologists, but the principles are general enough that they apply equally well to our lab. I first recommend learning the bare minimum about causal inference, like what a causal graph is, what the nodes and connections between them mean, and counterfactuals. Then, read the chapters under Foundations, Planning, and Execution. (Frankly (no pun intended), every chapter is great; just read the whole thing!)
 
-I tell students that if you're more than 70% sure something would lead to interesting results and it wouldn't take more than an hour to set it up, you should go ahead and run it. There truly is no better way to learn than by doing. All of the abstract math and seemingly arbitrary design choices you see in papers will start to make a lot more sense as you write the ideas out in code.
+I tell students that if you're more than 70% sure something would lead to interesting results and it wouldn't take more than half an hour to set up the code, you should go ahead and run it. There really is no better way to learn than by doing. All of the abstract math and seemingly arbitrary design choices you see in papers will start to make a lot more sense as you write the ideas out in code.
 
 # When should I start writing the paper?
 
-You should start writing the paper even before you have run the first experiment. This may seem counterintuitive, but outlining your project ahead of time can be a very efficient use of your time and energy. Here's why:
+You should start writing the paper even before you have run the first experiment. This may seem counterintuitive, but outlining your project ahead of time can be a very efficient use of your time and energy.
 * Writing the motivation helps you figure out whether the project is worth doing in the first place.
 * Writing an outline of all of the experiments and methods forces you to clarify your ideas to yourself. This can help you figure out whether your intuitions are solid or whether the idea was more of a nice dream that may not be operationalizable or tractable. It also helps you figure out whether your multiple experiments convey the story you want to tell effectively, or whether there are gaps that need filling.
 * Putting in idealized sketches of the results helps you figure out whether the kinds of measurements you hope to take will actually help make the point you're trying to make _before_ you spend the time setting up the analysis.
-
-# Assorted Writing Tips
-
-Coming soon!
 
 # How do I come up with ideas?
 
@@ -25,11 +21,17 @@ The solution is mainly reading and experience. With enough exposure, you'll find
 
 # What should I read?
 
-Read broadly and deeply.
+Read deeply and broadly.
 
-As for depth: Once you've found your niche, do your best to read the greatest papers related to your exact topic. (These will not often be the latest papers.) Even in the current fast-moving interpretability/NLP research landscape, there will not be a ton of these, but there will certainly be some that come out between when you start and when you end your project. Whether you should read a recent paper depends on how impactful it is likely to be and how strong its science is; these may be hard to assess when you're starting out, but you'll get better at telling the difference with experience.
+As for depth: Once you've found your niche, do your best to read influential papers related to your current project topic. (These will not always be the latest papers.) Even in the current fast-moving interpretability/NLP research landscape, there will not usually be a ton of these for your current project topic, but there will certainly be some that come out between when you start and when you end your project. Whether you should read a recent paper depends on how impactful it is likely to be and how strong its science is; these may be hard to assess when you're starting out, but you'll get better at telling the difference with experience.
 
-As for breadth: do not restrict yourself to just reading the latest work in your niche! Read broadly. Find an academic topic you love reading about just because it's interesting to you, even if it seems like it has nothing to do with your research at first. As you gain more experience, you will realize that even disparate ideas are often connectable in fascinating ways, especially when the ideas have shown some staying power. Seek out some classic papers from before the year 2020 (ideally from before 2000 if you can). Learn about the provenance of the problems you're working on and their current top solutions. Maybe also look into solutions that used to be popular, and why they've fallen out of favor.
+As for breadth: do not restrict yourself to the latest work in your niche! Read broadly. Find an academic topic you love reading about just because it's interesting to you, even if it seems like it has nothing to do with your research at first. As you gain more experience, you will realize that even disparate ideas are often connectable in fascinating ways, especially when the ideas have shown some staying power. Seek out some classic papers from before the year 2020 (ideally from before 2000 if you can). Learn about the provenance of the problems you're working on and their current top solutions. Maybe also look into solutions that used to be popular, and why they've fallen out of favor.
+
+# How much should I read?
+
+I don't think there's any one answer. For a given project, you should at least be aware of how the state-of-the-art baseline works, a few studies that use similar methods and/or metrics and/or datasets as you, and a coarse-grained history of the task you're trying to solve. More interdisciplinary projects might also require some reading about how different fields have approached similar problems.
+
+I do believe there is such a thing as reading too much, but it's hard to do. Symptoms of this include an inability to think outside of the boxes drawn by papers you've read, or using reading as procrastination on writing or experimentation.
 
 # LLM Usage Recommendations
 
