@@ -1,4 +1,4 @@
-Here's a non-exhaustive list of topics related to the lab's work. These categories focus on items that are _not_ machine learning related.
+Here's a non-exhaustive list of topics related to the lab's work. These are areas outside of mainstream machine learning that strongly influence how we think about language models, and scientific inquiry in general.
 
 # Linguistics
 
