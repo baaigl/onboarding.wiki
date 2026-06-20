@@ -15,11 +15,12 @@ I've also found it helpful to read about the different kinds of predictions made
 
 # Cognitive Science
 
-The history of neural networks is deeply interwoven with the history of cognitive science. I highly recommend reading about this history! Look into these more classic topics:
+The history of neural networks is deeply interwoven with the history of cognitive science. I highly recommend reading about this history! Look into these topics:
 - Connectionism
 - Parallel distributed processing
 - Bayesian models of cognition
 - Concept learning and inductive biases
+- Resource-rational and resource-constrained cognition
 - The past tense debate (Rumelhart & McClelland versus Pinker & Prince), and related debates about symbolic versus connectionist approaches
 
 # Causality
