@@ -2,17 +2,20 @@ Here's a non-exhaustive list of topics related to the lab's work. These are area
 
 # Linguistics
 
-Our lab is focused on the language modality. It is important to understand the structure of your data. Here are some topics that have led to very fruitful research outputs in recent work:
+Our lab is focused on language. Language has rich structure that often cannot be fully appreciated by inspecting datasets. Linguistics provides theories and tools for understanding what underlying structure language models are actually modeling. Many papers have been written about whether and to what extent language models learn the kinds of formal constructs linguists believe are latent in natural language, or even capital-L Language. Here are some topics that have led to very fruitful research outputs in recent work:
 - Syntax
 - Discourse
 - Pragmatics
+- Generative grammar vs. construction grammar
+- Neo-structuralism
 
 # Cognitive Science
 
-The history of neural networks is deeply interwoven with the history of cognitive science. I highly recommend reading about this history! Look into these topics:
+The history of neural networks is deeply interwoven with the history of cognitive science. I highly recommend reading about this history! Look into these more classic topics:
 - Connectionism
 - Parallel distributed processing
-- The past tense debate
+- The past tense debate (Rumelhart & McClelland versus Pinker & Prince)
+- Related debates about symbolic versus connectionist approaches
 
 # Causality
 
