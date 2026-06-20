@@ -4,28 +4,31 @@ Here's a non-exhaustive list of topics related to the lab's work. These are area
 
 Our lab is focused on language. Language has rich structure that often cannot be fully appreciated by inspecting datasets. Linguistics provides theories and tools for understanding what underlying structure language models are actually modeling. Many papers have been written about whether and to what extent language models learn the kinds of formal constructs linguists believe are latent in natural language, or even capital-L Language. Here are some very broad topics that have led to very fruitful research outputs in recent work:
 - Syntax: filler-gap dependencies, subject-verb agreement, syntactic transformations
+- Psycholinguistics: predictive processing, surprisal theory
 - Discourse: entity tracking
 - Linguistic typology: multilinguality, generalization across language families
 - Sociolinguistics: representation, bias, variation across groups
 
-I've also found it interesting to read about the different kinds of predictions made by different theories:
+I've also found it helpful to read about the different kinds of predictions made by different theories:
 - Generative grammar vs. construction grammar
-- Neo-structuralism (e.g., paradigmatic structure, relational meaning, distributional approaches)
+- Neo-structuralism (e.g., relational meaning, distributional approaches)
 
 # Cognitive Science
 
 The history of neural networks is deeply interwoven with the history of cognitive science. I highly recommend reading about this history! Look into these more classic topics:
 - Connectionism
 - Parallel distributed processing
-- The past tense debate (Rumelhart & McClelland versus Pinker & Prince)
-- Related debates about symbolic versus connectionist approaches
+- Bayesian models of cognition
+- Concept learning and inductive biases
+- The past tense debate (Rumelhart & McClelland versus Pinker & Prince), and related debates about symbolic versus connectionist approaches
 
 # Causality
 
 Experiments are usually just well-designed tests of causal hypotheses, even if you aren't using counterfactual interventions to test them. Knowing more about this framework can be enlightening and very fundamental. The go-to resource is Causality by Judea Pearl (I keep a copy or two around; ask for mine if you like). The following topics come up a lot in our work:
 - Causal mediation analysis
 - Identifiability
-- Counterfactual interventions
+- Causal abstraction
+- Counterfactual interventions (and the conditions of their validity)
 
 # Math
 
