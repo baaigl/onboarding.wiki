@@ -20,7 +20,7 @@ The history of neural networks is deeply interwoven with the history of cognitiv
 - Parallel distributed processing
 - Bayesian models of cognition
 - Concept learning and inductive biases
-- Resource-rational and resource-constrained cognition
+- Resource-rational and memory-constrained cognition
 - The past tense debate (Rumelhart & McClelland versus Pinker & Prince), and related debates about symbolic versus connectionist approaches
 
 # Causality
