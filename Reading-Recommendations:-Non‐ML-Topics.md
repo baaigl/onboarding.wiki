@@ -2,12 +2,15 @@ Here's a non-exhaustive list of topics related to the lab's work. These are area
 
 # Linguistics
 
-Our lab is focused on language. Language has rich structure that often cannot be fully appreciated by inspecting datasets. Linguistics provides theories and tools for understanding what underlying structure language models are actually modeling. Many papers have been written about whether and to what extent language models learn the kinds of formal constructs linguists believe are latent in natural language, or even capital-L Language. Here are some topics that have led to very fruitful research outputs in recent work:
-- Syntax
-- Discourse
-- Pragmatics
+Our lab is focused on language. Language has rich structure that often cannot be fully appreciated by inspecting datasets. Linguistics provides theories and tools for understanding what underlying structure language models are actually modeling. Many papers have been written about whether and to what extent language models learn the kinds of formal constructs linguists believe are latent in natural language, or even capital-L Language. Here are some very broad topics that have led to very fruitful research outputs in recent work:
+- Syntax: filler-gap dependencies, subject-verb agreement, syntactic transformations
+- Discourse: entity tracking
+- Linguistic typology: multilinguality, generalization across language families
+- Sociolinguistics: representation, bias, variation across groups
+
+I've also found it interesting to read about the different kinds of predictions made by different theories:
 - Generative grammar vs. construction grammar
-- Neo-structuralism
+- Neo-structuralism (e.g., paradigmatic structure, relational meaning, distributional approaches)
 
 # Cognitive Science
 
