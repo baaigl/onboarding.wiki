@@ -2,7 +2,9 @@ Science seems like an entirely rational process from the outside, but it is full
 
 # How do I design a good experiment? When should I run an experiment?
 
-Michael C. Frank has a wonderful online book about this called [Experimentology](https://experimentology.io). It's very short and accessible, and I highly recommend reading the whole thing. It was written for psychologists, but the principles are general enough that they apply equally well to our lab. I first recommend learning the bare minimum about causal inference, like what a causal graph is, what the nodes and connections between them mean, and counterfactuals. Then, read the chapters under Foundations, Planning, and Execution. (Frankly (no pun intended), every chapter is great; just read the whole thing!)
+Michael C. Frank has a wonderful online book about this called [Experimentology](https://experimentology.io). It's very short and accessible, and I highly recommend reading the whole thing. It was written for psychologists, but the principles are general enough that they apply equally well to our lab.
+
+I first recommend learning the bare minimum about causal inference, like what a causal graph is, what the nodes and connections between them mean, and counterfactuals. Even if your work is not explicitly causal, these concepts are very illuminating: they help us think about the purpose of an experiment, and can help clarify what conclusions an experiment can or cannot support. Then, read the chapters under Foundations, Planning, and Execution. (Frankly (no pun intended), every chapter is great; just read the whole thing!)
 
 I tell students that if you're more than 70% sure something would lead to interesting results and it wouldn't take more than half an hour to set up the code, you should go ahead and run it. There really is no better way to learn than by doing. All of the abstract math and seemingly arbitrary design choices you see in papers will start to make a lot more sense as you write the ideas out in code.
 
