@@ -1,5 +1,19 @@
 Science seems like an entirely rational process from the outside, but it is full of many decisions that seem to have no best answer in the moment. Questions like "what makes a good figure" or "when should I do X" are highly dependent on your project and your own scientific style. I've summarized my views on common questions like these here; you may disagree, but if nothing else, they may be useful as starting points!
 
+# How should a project go, generally speaking?
+
+By default, a nice model for empirical projects looks something like this:
+
+1. Start with a hypothesis or interest in an area. Do a literature review on that topic
+2. Propose a project that will advance our understanding of that topic, usually via providing supporting or contradictory evidence for some hypothesis
+3. Devise some experiment, run the experiment, and present the results in meetings
+4. Repeat (3) until you have enough evidence to write a paper
+5. Write the manuscript and submit
+
+I actually like to write the manuscript right after step (2). See "When should I start writing the paper?" below.
+
+For (5), please, please do not leave this until the last minute! Writing well takes a lot of time. Ideally, you should give a complete rough draft containing all results and sections at least one week before a big deadline. Any later than this and it's hard to say whether there will be enough time to present ideas well or fill in any emergency gaps in the story/results.
+
 # How do I design a good experiment? When should I run an experiment?
 
 Michael C. Frank has a wonderful online book about this called [Experimentology](https://experimentology.io). It's very short and accessible, and I highly recommend reading the whole thing. It was written for psychologists, but the principles are general enough that they apply equally well to our lab.
@@ -12,8 +26,10 @@ I tell students that if you're more than 70% sure something would lead to intere
 
 You should start writing the paper even before you have run the first experiment. This may seem counterintuitive, but outlining your project ahead of time can be a very efficient use of your time and energy.
 * Writing the motivation helps you figure out whether the project is worth doing in the first place.
-* Writing an outline of all of the experiments and methods forces you to clarify your ideas to yourself. This can help you figure out whether your intuitions are solid or whether the idea was more of a nice dream that may not be operationalizable or tractable. It also helps you figure out whether your multiple experiments convey the story you want to tell effectively, or whether there are gaps that need filling.
+* Writing an outline of all of the experiments and methods forces you to clarify your ideas to yourself. This can help you figure out whether your intuitions are solid or whether the idea was more of a nice dream that may not be operationalizable or tractable. It also helps you figure out whether your planned experiments convey the story you want to tell effectively, or whether there are gaps that need filling.
 * Putting in idealized sketches of the results helps you figure out whether the kinds of measurements you hope to take will actually help make the point you're trying to make _before_ you spend the time setting up the analysis.
+
+When outlining, I like to put fake idealized figures into a paper before any experiments have been run. This lets me know whether, even if I were to get the best possible results, I would actually be able to write a good paper on that topic.
 
 # How do I come up with ideas?
 
