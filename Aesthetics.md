@@ -1,4 +1,4 @@
-Art and science are not so different. The purpose of both is to ask new questions about the unknown, and present one's novel insights into the unknown in a way that the audience can understand and appreciate. Art aims to convey these truths by eliciting particular emotions and reactions, whereas science aims to convey novel truths via evidence and rational argument.
+Art and science are not so different. The purpose of both is to ask new questions about the unknown, and present one's novel insights into the unknown in a way that the audience can understand and appreciate. Art aims to convey these insights by eliciting particular emotions and reactions, whereas science aims to convey novel insights via evidence and rational argument.
 
 The way you present your evidence and arguments is key to ensuring that your audience fully appreciates what you have to say. Many of the following tips are focused on clarifying how you present information, but some of them also have to do with improving how you tell a story.
 
