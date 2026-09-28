@@ -38,7 +38,7 @@ And see this page for detail specifically about using GPUs: https://www.bu.edu/t
 
 ## Example VS Code setup
 
-It is possible to use the (vs-code remote ssh)[https://code.visualstudio.com/docs/remote/ssh] package to directly work on the clusters.
+It is possible to use the [vs-code remote ssh](https://code.visualstudio.com/docs/remote/ssh) package to directly work on the clusters.
 
 Some tips and tricks:
 - If you want to avoid logging in repeatedly with your password, add you ssh key (`ssh-copy-id -i ~/.ssh/id_rsa.pub remote-user@remote-host`)
