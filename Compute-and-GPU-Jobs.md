@@ -35,6 +35,30 @@ Please see this page for more detailed documentation: https://www.bu.edu/tech/su
 
 And see this page for detail specifically about using GPUs: https://www.bu.edu/tech/support/research/software-and-programming/gpu-computing/
 
+
+## Example VS Code setup
+
+It is possible to use the vs-code remote ssh package to directly work on the clusters.
+
+Some tips and tricks:
+- If you want to avoid logging in repeatedly with your password, add you ssh key (`ssh-copy-id -i ~/.ssh/id_rsa.pub remote-user@remote-host`)
+- If you want to run repeated small interactive test scripts on the cluster, an agent, or a Jupyter notebook, the usage limits on the login node prevent you from doing that. Processes longer than 15min with significant CPU usage will be killed. Instead, start an interactive session e.g. via `qrsh -P ivc-ml -now n -l h_rt=8:00:00 -pe omp 8 -l mem_per_core=8G -verbose`. 
+- To connect vs code to your interactive node, you can specify the correct node by finding it in `stat -u $USER`. For convenience, you can configure your `~/.ssh/config` by adding the following host setup: 
+
+```
+Host buc
+    HostName scc2.bu.edu
+    User <BU-username>
+
+# Automated Target that always finds your active qrlogin node. Leave the name dummy, it doesn't matter.
+Host buc-compute
+    HostName dummy
+    User <BU-username>
+    ProxyCommand ssh buc "nc \$(qstat -u \$USER | grep QRLOGIN | awk '{print \$8}' | awk -F'[@.]' '{print \$2}') 22"
+    ForwardX11 yes
+    ForwardX11Trusted yes
+```
+
 # Further Documentation
 
 The SCC has pretty great documentation. Please see the SCC Support Page for more detailed info: https://www.bu.edu/tech/support/research/
